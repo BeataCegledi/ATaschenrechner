@@ -1,30 +1,30 @@
-# 🧮 ATaschenrechner – Java GUI Taschenrechner
+#  ATaschenrechner  Java GUI Taschenrechner
 
 Ein grafischer Taschenrechner mit Java Swing, erstellt als erstes Java-GUI-Projekt.
 
 ---
 
-## 📋 Beschreibung
+##  Beschreibung
 
 Dieser Taschenrechner wurde mit `javax.swing` gebaut und demonstriert die Grundlagen der ereignisgesteuerten Programmierung in Java.
 
 ---
 
-## ⚙️ Funktionen
+##  Funktionen
 
 | Funktion | Beschreibung |
 |---|---|
 | `+` `-` `*` `/` | Grundrechenarten |
 | `=` | Ergebnis anzeigen & Reset |
-| `ZURÜCK` | Letztes Zeichen löschen |
-| `DEL` | Alles zurücksetzen |
-| `Enter` | Zahl übernehmen |
+| `ZURCK` | Letztes Zeichen lschen |
+| `DEL` | Alles zurcksetzen |
+| `Enter` | Zahl bernehmen |
 | Division durch 0 | Warnung per Pop-up |
-| Ungültige Eingabe | Warnung per Pop-up |
+| Ungltige Eingabe | Warnung per Pop-up |
 
 ---
 
-## 🧠 Java-Konzepte
+##  Java-Konzepte
 
 | Konzept | Verwendung |
 |---|---|
@@ -34,11 +34,11 @@ Dieser Taschenrechner wurde mit `javax.swing` gebaut und demonstriert die Grundl
 | `JOptionPane` | Pop-up Warnfenster |
 | `Double.parseDouble()` | String zu Zahl konvertieren |
 | `NumberFormatException` | Fehlerbehandlung bei falscher Eingabe |
-| Lambda `e -> {}` | Kurzschreibweise für ActionListener (Java 8+) |
+| Lambda `e -> {}` | Kurzschreibweise fr ActionListener (Java 8+) |
 
 ---
 
-## ▶️ Ausführen
+##  Ausfhren
 
 ```bash
 javac ATaschenrechner.java
@@ -47,7 +47,7 @@ java ATaschenrechner
 
 ---
 
-## 👩‍💻 Über die Entwicklerin
+##  ber die Entwicklerin
 
-Beata Cegledi – Umschulung zur Fachinformatikerin Anwendungsentwicklung  
+Beata Cegledi  Umschulung zur Fachinformatikerin Anwendungsentwicklung  
 Dieses Projekt entstand im Rahmen des Java-GUI-Lernfelds.
